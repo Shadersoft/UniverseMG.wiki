@@ -2,7 +2,7 @@
 
 **1** Open the project in Netbeans.  
 **2** Navigate to the package called: com.Shadersoft.UniverseMG.Commands.  
-**3** Create a new java class called "Command_<command>" where <command> is your command name.  
+**3** Create a new java class called "Command_\<command\>" where \<command\> is your command name.  
 The code should now look like this:
 ```
 /*
@@ -86,7 +86,7 @@ public class Command_examplecommand implements UMGCommand {
 ```
 
 **6** Refer to http://wiki.bukkit.org/Plugin_Tutorial for information about coding the command.  
-**7** Register the command via the commandhandler by going to the main "UniverseMG.java" class in "com.Shadersoft.UniverseMG" and add the command by adding "commandList.put("<command>", new Command_<command>());".  
+**7** Register the command via the commandhandler by going to the main "UniverseMG.java" class in "com.Shadersoft.UniverseMG" and add the command by adding "commandList.put("\<command\>", new Command_\<command\>());".  
 **8** Register the command via "plugin.yml" by going to the default package, navigating to "plugin.yml" and adding your command to the "commands" section.  
 An example plugin.yml would look like this:
 ```
