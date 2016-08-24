@@ -93,7 +93,8 @@ An example plugin.yml would look like this:
 name: UniverseMG
 version: 1.0
 main: com.Shadersoft.UniverseMG.UniverseMG
-authors: [Mafrans, SorryIm2Fresh, <yourname>] //example: "Tobster"
+authors: [Mafrans, SorryIm2Fresh, <yourname>] 
+#Where "<yourname>" is your username, example: "Tobster"
 
 commands:
     examplecommand:
