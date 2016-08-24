@@ -4,7 +4,8 @@ This is an quick start guide to creating a command in the Netbeans IDE.
 2. Navigate to the package called: com.Shadersoft.UniverseMG.Commands.
 3. Create a new java class called "Command_<command>" where <command> is your command name.
 The code should now look like this:
-`/*
+`
+/*
  * To change this license header, choose License Headers in Project Properties.
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
@@ -18,7 +19,8 @@ package com.Shadersoft.UniverseMG.Commands;
  */
 public class Command_examplecommand {
 
-}`
+}
+`
 
 4. Make the command implement the interface UMGCommand, by adding `implements UMGCommand` after your class name.
 Your code will get an error, resolve this by pressing on the error sign at your line and choosing `implement all abstract classes`.
